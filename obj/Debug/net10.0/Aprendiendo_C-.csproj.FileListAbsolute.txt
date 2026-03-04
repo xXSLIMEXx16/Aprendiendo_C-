@@ -1,0 +1,15 @@
+C:\Users\cuscu\Desktop\Aprendiendo_C-\bin\Debug\net10.0\Aprendiendo_C-.exe
+C:\Users\cuscu\Desktop\Aprendiendo_C-\bin\Debug\net10.0\Aprendiendo_C-.deps.json
+C:\Users\cuscu\Desktop\Aprendiendo_C-\bin\Debug\net10.0\Aprendiendo_C-.runtimeconfig.json
+C:\Users\cuscu\Desktop\Aprendiendo_C-\bin\Debug\net10.0\Aprendiendo_C-.dll
+C:\Users\cuscu\Desktop\Aprendiendo_C-\bin\Debug\net10.0\Aprendiendo_C-.pdb
+C:\Users\cuscu\Desktop\Aprendiendo_C-\obj\Debug\net10.0\Aprendiendo_C-.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cuscu\Desktop\Aprendiendo_C-\obj\Debug\net10.0\Aprendiendo_C-.AssemblyInfoInputs.cache
+C:\Users\cuscu\Desktop\Aprendiendo_C-\obj\Debug\net10.0\Aprendiendo_C-.AssemblyInfo.cs
+C:\Users\cuscu\Desktop\Aprendiendo_C-\obj\Debug\net10.0\Aprendiendo_C-.csproj.CoreCompileInputs.cache
+C:\Users\cuscu\Desktop\Aprendiendo_C-\obj\Debug\net10.0\Aprendiendo_C-.sourcelink.json
+C:\Users\cuscu\Desktop\Aprendiendo_C-\obj\Debug\net10.0\Aprendiendo_C-.dll
+C:\Users\cuscu\Desktop\Aprendiendo_C-\obj\Debug\net10.0\refint\Aprendiendo_C-.dll
+C:\Users\cuscu\Desktop\Aprendiendo_C-\obj\Debug\net10.0\Aprendiendo_C-.pdb
+C:\Users\cuscu\Desktop\Aprendiendo_C-\obj\Debug\net10.0\Aprendiendo_C-.genruntimeconfig.cache
+C:\Users\cuscu\Desktop\Aprendiendo_C-\obj\Debug\net10.0\ref\Aprendiendo_C-.dll
